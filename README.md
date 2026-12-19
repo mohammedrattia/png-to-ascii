@@ -4,7 +4,7 @@ A minimal PNG-to-ASCII converter written from scratch in C++. It parses PNG chun
 
 ## Demo
 
-[Watch the 10x timelapse](https://youtu.be/oMllUYdzYOE)
+![Watch the 10x timelapse](https://youtu.be/oMllUYdzYOE)
 
 ## Usage
 
